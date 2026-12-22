@@ -12,8 +12,8 @@ Distribuição do semestre:
 
 | Semana | Tipo | Título | Notebook / Entrega |
 | :---: | :--- | :--- | :--- |
-| **01** | Prática 01 | Setup Único (`uv`), Git Essencial e Imagem como Matriz | `notebooks/01_setup_git_imagem_matriz.ipynb` |
-| **02** | Prática 02 | Visão Clássica com OpenCV: BGR/HSV, Filtros e Contornos | `notebooks/02_opencv_cores_filtros_contornos.ipynb` |
+| **01** | Prática 01 | Fundamentos: Imagens Digitais, NumPy e Git | `notebooks/01_fundamentos_imagens_numpy_visao_computacional.ipynb` |
+| **02** | Prática 02 | Visão Clássica com OpenCV: Cores, Filtros e Contornos | `notebooks/02_opencv_visao_classica_cores_filtros_contornos.ipynb` |
 | **03** | Prática 03 | Pipeline de Vídeo com OpenCV (`VideoCapture`, `VideoWriter`, ROI) | `notebooks/03_pipeline_video_opencv_roi.ipynb` |
 | **04** | Prática 04 | Das Regras às CNNs: Classificação e Transfer Learning | `notebooks/04_cnn_classificacao_transfer_learning.ipynb` |
 | **05** | Prática 05 | Detecção em Tempo Real com YOLO26 (`predict`, `conf`, `stream`) | `notebooks/05_deteccao_yolo_inferencia_parametros.ipynb` |
